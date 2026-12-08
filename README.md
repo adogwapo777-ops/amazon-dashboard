@@ -2,7 +2,7 @@
 
 An interactive Streamlit dashboard that explores how Amazon India products are priced, discounted, and rated.
 
-**🔗 Live dashboard:** [paste your .streamlit.app link here]
+**🔗 Live dashboard:** [(https://amazon-dashboard-123.streamlit.app/)
 **📦 Dataset:** [Amazon Sales Dataset on Kaggle](https://www.kaggle.com/datasets/karkavelrajaj/amazon-sales-dataset)
 
 ---
@@ -101,7 +101,9 @@ To rebuild the clean data yourself, download `amazon.csv` from the Kaggle link a
 
 ## 👥 Authors
 
-[Your name] and [teammate name]
+[Aldren Quezon]
+[Mark Angelo Soco]
+[Xyron Obnimaga Magdolot]
 
 ## 📄 License and Data Credit
 
