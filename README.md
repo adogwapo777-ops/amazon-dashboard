@@ -101,9 +101,9 @@ To rebuild the clean data yourself, download `amazon.csv` from the Kaggle link a
 
 ## 👥 Authors
 
-[Aldren Quezon]
-[Mark Angelo Soco]
-[Xyron Obnimaga Magdolot]
+- Aldren Quezon
+- Mark Angelo Soco
+- Xyron Obnimaga Magdolot
 
 ## 📄 License and Data Credit
 
